@@ -1,0 +1,1 @@
+execute at @e[type=slime] at @s run playsound minecraft:entity.firework_rocket.blast
