@@ -30,10 +30,10 @@ execute as @e[name="bullet"] run data merge entity @s {NoGravity:1b}
 #[type=arrow] ~ ~ ~
 #execute as @e[type=armor_stand] at @s run summon tnt_minecart
 
-execute as @e[name = "airstrike"] run function crossbow:airstrike
+execute as @e[name = "airstrike_bullet"] run function crossbow:airstrike
 
 #########################
 # test to made#
 # egg working
 # mine working
-# 
+# Sniper working
