@@ -34,6 +34,7 @@ execute as @e[name="bullet"] run data merge entity @s {NoGravity:1b}
 execute at @e[name="bullet_strike"] run function crossbow:airstrike
 
 execute as @e[name="air_strike"] at @s unless block ~ ~-1 ~ air run summon tnt ~ ~ ~ {explosion_power:10}
+execute as @e[type=arrow] at @s unless block ~ ~-0.1 ~ air run kill @s
 #########################
 # test to made#
 # egg working: true but to update
