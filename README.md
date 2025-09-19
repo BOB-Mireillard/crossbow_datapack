@@ -14,7 +14,7 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 - Grenades
 - Landmines
 
-# COMMANDS
+# USEFUL COMMANDS
 - `crossbow:load` : **Clear the custom items and give them back using the `crossbow:guns` function**
 - `crossbow:guns` : **Give back all the weapons**
 - `crossbow:kill` : **Kill all entities except players to prevent lag**

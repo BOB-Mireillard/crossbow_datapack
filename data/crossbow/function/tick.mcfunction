@@ -6,16 +6,13 @@ execute as @a unless data entity @s Inventory[{Slot:2b,id:"minecraft:egg"}] run 
 execute as @a unless data entity @s Inventory[{Slot:3b,id:"minecraft:endermite_spawn_egg"}] run item replace entity @s hotbar.3 with minecraft:endermite_spawn_egg
 
 # EGG to bomb
-# execute as @e[type=minecraft:egg] at @s unless block ~-1 ~-1 ~-1 air run summon minecraft:chicken ~ ~ ~ {CustomName:'"bomb"'}
-execute as @e[type=minecraft:egg,nbt={OnGround:1b}] run summon minecraft:chicken ~ ~ ~ {CustomName:'"bomb"'}
+execute as @e[type=minecraft:egg] at @s unless block ~-1 ~-1 ~-1 air run summon minecraft:chicken ~ ~ ~ {CustomName:'"bomb"'}
+execute as @e[type=minecraft:egg] at @s unless block ~1 ~-1 ~1 air run summon minecraft:chicken ~ ~ ~ {CustomName:'"bomb"'}
+# execute as @e[type=minecraft:egg,nbt={OnGround:1b}] run summon minecraft:chicken ~ ~ ~ {CustomName:'"bomb"'}
 execute at @e[name="bomb"] run summon minecraft:tnt ~ ~ ~ {explosion_power:8}
 
 # ENDERMITE block pattern
-execute as @e[type=endermite] run setblock ~ ~ ~ stone_pressure_plate
-execute as @e[type=endermite] run setblock ~ ~-1 ~ dispenser[facing=down]{Items:[{id:"silverfish_spawn_egg"}]}
-execute as @e[type=endermite] run setblock ~ ~-2 ~ air
-execute as @e[type=endermite] run setblock ~ ~-3 ~ stone
-
+execute at @e[type=endermite] run function crossbow:generate_mine
 
 # SILVERFISH to TNT
 execute at @e[type=minecraft:silverfish] run summon minecraft:tnt ~ ~4 ~
@@ -34,10 +31,11 @@ execute as @e[name="bullet"] run data merge entity @s {NoGravity:1b}
 #[type=arrow] ~ ~ ~
 #execute as @e[type=armor_stand] at @s run summon tnt_minecart
 
-execute as @e[name = "airstrike_bullet"] run function crossbow:airstrike
+execute at @e[name="bullet_strike"] run function crossbow:airstrike
 
+execute as @e[name="air_strike"] at @s unless block ~ ~-1 ~ air run summon tnt ~ ~ ~ {explosion_power:10}
 #########################
 # test to made#
-# egg working
-# mine working
-# Sniper working
+# egg working: true but to update
+# mine working :true
+# Sniper working : but one arrow

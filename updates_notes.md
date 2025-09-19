@@ -11,5 +11,5 @@ First stable version, includes the following weapons:
 **V.0.2**
 *(uncomming date)*
 Currently working on new weapons:
-- Sniper rifle
+- Sniper rifle (added)
 - (coding some early airstrike mecanics)
