@@ -12,3 +12,4 @@ First stable version, includes the following weapons:
 *(uncomming date)*
 Currently working on new weapons:
 - Sniper rifle
+- Air Strike
