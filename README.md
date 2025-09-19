@@ -10,6 +10,7 @@ I was tired of making the command blocks again and again so I made a Datapack.
 This datapack uses custom crossbows and custom items to recreate weapons such as:
 - Automatic rifle
 - Shotgun
+- Sniper rifle
 - Grenades
 - Landmines
 
