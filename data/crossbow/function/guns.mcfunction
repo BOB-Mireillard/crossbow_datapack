@@ -1,13 +1,15 @@
-# Weapons Clear
+# Clear all the weapons
 clear @a crossbow
 clear @a egg
 clear @a silverfish_spawn_egg
 clear @a minecraft:arrow
 clear @a endermite_spawn_egg
 
-# Weapons Give#
-function crossbow:format_hotbar
+########################
+# Give all the weapons #
+########################
 
+function crossbow:format_hotbar
 # Sniper
 function crossbow:sniper
 # Airstrike

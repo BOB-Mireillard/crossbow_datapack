@@ -1,5 +1,7 @@
 ## Here's the main loop of the datapack, run every tick ##
 
+# Give players effect
+execute as @a at @s unless entity @s[nbt={active_effects:[{id:"minecraft:saturation"}]}] run effect give @s saturation infinite
 # Format hotbar
 function crossbow:format_hotbar
 function crossbow:kill_entities
@@ -20,12 +22,12 @@ execute as @e[name="bullet"] run data merge entity @s {NoGravity:1b}
 
 # Handle the Air Striker
 execute at @e[name="bullet_strike"] run function crossbow:airstrike
-execute as @e[name="air_strike"] at @s unless block ~ ~-1 ~ air run summon tnt ~ ~ ~ {explosion_power:10}
+execute as @e[name="air_strike"] at @s unless block ~ ~-2 ~ air run summon tnt ~ ~-2 ~ {explosion_power:10}
 
 #################################
 ########### TEST ZONE ###########
 #################################
-
+# execute at @e[name="bullet"] as @s run effect give @s speed infinite 
 # # sounds
 # playsound entity.firework_rocket.blast master @s ~ ~ ~
 

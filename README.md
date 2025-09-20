@@ -13,12 +13,13 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 - Sniper rifle
 - Grenades
 - Landmines
+- Air Strike
 
 # USEFUL COMMANDS
 - `crossbow:load` : **Clear the custom items and give them back using the `crossbow:guns` function**
 - `crossbow:guns` : **Give back all the weapons**
 - `crossbow:kill` : **Kill all entities except players to prevent lag**
-- `crossbow:tick` : **Main Loop: give grenades and landmines, kill tnts to prevent lag and duplicating, handle grenades and landmines mecanics**
+- `crossbow:tick` : **Main Loop**
 
 # CREDITS
 *This Datapacks was made by BOB_Mireillard for* ***Marphys Studio.***
