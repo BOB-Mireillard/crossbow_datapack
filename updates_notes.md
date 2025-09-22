@@ -14,4 +14,6 @@ Optimizing currents features
 Adding new weapons:
 - Sniper rifle
 - Air Strike
+Adding some features:
 - Command to give saturation
+- (black screen when dead)

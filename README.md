@@ -1,14 +1,19 @@
-# crossbow_datapack V.0.2 (For 1.21.4)
+# Crossbow Warfare Datapack V.0.2 (For 1.21.4)
 *(September 18th 2025 update)*
 
-A litle datapack I first made for my friends and me to automatise a minigame I "invented"
+**/!\ THIS DataPack is NOT made to be compatible with other datapacks as it kills**
+**constantly entities such as tnt, arrows, and items, especially if you do /reload**
+
+***If you want a version compatible with other datapacks contact me and I'll try my best.***
+
+Here's a litle datapack I first made for my friends and me to automatise a minigame I "invented"
 I was tired of making the command blocks again and again so I made a Datapack.
 
 # DESCRIPTION
 **Minecraft Version: __1.21.4__**
 
 This datapack uses custom crossbows and custom items to recreate weapons such as:
-- Automatic rifle
+- Automatic rifle (use an autoclick for a better result)
 - Shotgun
 - Sniper rifle
 - Grenades
@@ -16,10 +21,15 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 - Air Strike
 
 # USEFUL COMMANDS
-- `crossbow:load` : **Clear the custom items and give them back using the `crossbow:guns` function**
-- `crossbow:guns` : **Give back all the weapons**
+- `crossbow:load` : **Clear the custom items, give them back and kill all the entities**
+- `crossbow:guns` : **Give back all the weapons (use /reload instead if you can)**
 - `crossbow:kill` : **Kill all entities except players to prevent lag**
 - `crossbow:tick` : **Main Loop**
+
+***Some other functions shouldn't be used, here's what happens if you run them:***
+- `crossbow:airstrike` : **Summon a creeper that will instantly kill you**
+- `crossbow:generate_mine` : **generate a landmine directly at your feet (you don't want to step on it.)**
+
 
 # CREDITS
 *This Datapacks was made by BOB_Mireillard for* ***Marphys Studio.***
