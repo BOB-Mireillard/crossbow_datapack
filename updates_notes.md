@@ -17,3 +17,4 @@ Adding new weapons:
 Adding some features:
 - Command to give saturation
 - (black screen when dead)
+- Automatic spawnpoint

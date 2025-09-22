@@ -1,5 +1,8 @@
 ## Here's the main loop of the datapack, run every tick ##
 
+# Handle the scoreboards
+execute at @a[scores={black_screen=1}] as @s run function crossbow:black_screen
+
 # Give players effect
 execute as @a at @s unless entity @s[nbt={active_effects:[{id:"minecraft:saturation"}]}] run effect give @s saturation infinite
 # Format hotbar
@@ -32,3 +35,7 @@ execute as @e[name="air_strike"] at @s unless block ~ ~-2 ~ air run summon tnt ~
 # playsound entity.firework_rocket.blast master @s ~ ~ ~
 
 #########################
+
+# shih to test:
+# - Spawnpoint
+# - black dead
