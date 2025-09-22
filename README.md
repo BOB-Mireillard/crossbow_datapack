@@ -33,7 +33,9 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 
 # CREDITS
 *This Datapacks was made by BOB_Mireillard for* ***Marphys Studio.***
+
 *This work is free to use on your server but credit me if possible*
+
 *With the association of:*
 
 *- Romanng*
