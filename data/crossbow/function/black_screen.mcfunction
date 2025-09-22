@@ -1,4 +1,6 @@
 # Display a "black screen" when a player die #
 
 effect give @s darkness 3 255
-scoreboard players set @s black_screen 0
+# maybe an imunite cooldown
+effect give @s resistance 3 255
+scoreboard players reset @s black_screen

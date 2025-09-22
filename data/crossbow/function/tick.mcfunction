@@ -30,7 +30,7 @@ execute as @e[name="air_strike"] at @s unless block ~ ~-2 ~ air run summon tnt ~
 #################################
 ########### TEST ZONE ###########
 #################################
-# execute at @e[name="bullet"] as @s run effect give @s speed infinite 
+
 # # sounds
 # playsound entity.firework_rocket.blast master @s ~ ~ ~
 
@@ -39,3 +39,4 @@ execute as @e[name="air_strike"] at @s unless block ~ ~-2 ~ air run summon tnt ~
 # shih to test:
 # - Spawnpoint
 # - black dead
+# - scoreboars (set reset and values)

@@ -1,0 +1,9 @@
+# Set all the scoreboard 
+scoreboard objectives add black_screen deathCount
+scoreboard objectives add do_spawnpoint dummy
+scoreboard objectives add kill playerKillCount
+scoreboard objectives add death_count deathCount
+
+# Display the scoreboard
+scoreboard objectives setdisplay below_name kill
+scoreboard objectives setdisplay list death_count

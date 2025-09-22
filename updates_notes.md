@@ -18,3 +18,7 @@ Adding some features:
 - Command to give saturation
 - (black screen when dead)
 - Automatic spawnpoint
+- setting some scoreboard such as :
+    - death count
+    - kill count
+    - death count but to get black shih
