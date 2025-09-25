@@ -30,7 +30,8 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 
 ***Some other functions shouldn't be used, here's what happens if you run them:***
 - `crossbow:airstrike` : **Summon a creeper that will instantly kill you**
-- `crossbow:generate_mine` : **generate a landmine directly at your feet (you don't want to step on it.)**
+- `crossbow:generate_mine` : **Generate a landmine directly at your feet (you don't want to step on it.)**
+- `crossbow:black_screen` : **Will make you blind for a moment**
 
 
 # CREDITS
