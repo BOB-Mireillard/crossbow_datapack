@@ -21,6 +21,8 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 - Air Strike
 
 # USEFUL COMMANDS
+- `crossbow:enable_spawnpoint` : **Enable the automatic respawn (every 30sec)**
+- `crossbow:disable_spawnpoint` : **Disable the  automatic respawn**
 - `crossbow:load` : **Clear the custom items, give them back and kill all the entities**
 - `crossbow:guns` : **Give back all the weapons (use /reload instead if you can)**
 - `crossbow:kill` : **Kill all entities except players to prevent lag**

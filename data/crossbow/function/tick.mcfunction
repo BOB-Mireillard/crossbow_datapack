@@ -25,7 +25,8 @@ execute as @e[name="bullet"] run data merge entity @s {NoGravity:1b}
 
 # Handle the Air Striker
 execute at @e[name="bullet_strike"] run function crossbow:airstrike
-execute as @e[name="air_strike"] at @s unless block ~ ~-2 ~ air run summon tnt ~ ~-2 ~ {explosion_power:10}
+execute as @e[name="air_strike"] at @s unless block ~ ~-2 ~ air run function crossbow:summon_airstrike
+execute as @e[name="air_strike"] at @s unless block ~ ~-1 ~ air run function crossbow:summon_airstrike
 
 #################################
 ########### TEST ZONE ###########
