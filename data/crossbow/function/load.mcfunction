@@ -10,4 +10,4 @@ function crossbow:kill
 function crossbow:spawnpoint
 
 # Confirm reload
-say "Reloaded !"
+tellraw @a "Reloaded !"

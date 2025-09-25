@@ -8,3 +8,4 @@ scoreboard players reset @a death_count
 # Display the scoreboard
 scoreboard objectives setdisplay below_name
 scoreboard objectives setdisplay list
+scoreboard objectives setdisplay sidebar

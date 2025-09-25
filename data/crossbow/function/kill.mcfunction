@@ -13,4 +13,4 @@ kill @e[type=!player]
 kill @e[type=!player]
 kill @e[type=!player]
 kill @e[type=!player]
-say "all clear"
+tellraw @a "All clear !"

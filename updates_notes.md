@@ -15,10 +15,10 @@ Adding new weapons:
 - Sniper rifle
 - Air Strike
 Adding some features:
-- Command to give saturation
-- (black screen when dead)
+- Saturation effect all the time
+- Black screen when you die
 - Automatic spawnpoint
-- setting some scoreboard such as :
-    - death count
-    - kill count
-    - death count but to get black shih
+- Setting some scoreboards such as :
+    - Death count
+    - Kill count
+    - Death count but to trigger the black screen
