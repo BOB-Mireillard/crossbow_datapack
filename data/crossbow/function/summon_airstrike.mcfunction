@@ -2,4 +2,4 @@
 
 summon tnt ~ ~-2 ~ {explosion_power:15}
 kill @s[name="air_strike"]
-schedule function crossbow:kill 5s
+schedule function crossbow:kill 10s
