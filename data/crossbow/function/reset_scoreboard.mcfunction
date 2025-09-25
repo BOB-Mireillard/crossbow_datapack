@@ -1,9 +1,9 @@
-# Set all the scoreboard 
+# Funtion to reset all the scoreboards
 
-scoreboard players reset * black_screen
-scoreboard players reset * do_spawnpoint 
-scoreboard players reset * kill
-scoreboard players reset * death_count
+scoreboard players reset @a black_screen
+scoreboard players reset @a do_spawnpoint
+scoreboard players reset @a kill
+scoreboard players reset @a death_count
 
 # Display the scoreboard
 scoreboard objectives setdisplay below_name

@@ -1,7 +1,7 @@
 ## Here's the main loop of the datapack, run every tick ##
 
 # Handle the scoreboards
-execute at @a[scores={black_screen=1}] as @s run function crossbow:black_screen
+execute as @a if entity @s[scores={black_screen=1}] run function crossbow:black_screen
 
 # Give players effect
 execute as @a at @s unless entity @s[nbt={active_effects:[{id:"minecraft:saturation"}]}] run effect give @s saturation infinite
@@ -18,7 +18,7 @@ execute at @e[name="bomb"] run summon minecraft:tnt ~ ~ ~ {explosion_power:8}
 execute at @e[type=endermite] run function crossbow:generate_mine
 
 # SILVERFISH to TNT
-execute at @e[type=minecraft:silverfish] run summon minecraft:tnt ~ ~4 ~
+execute at @e[name="explosif"] run summon minecraft:tnt ~ ~4 ~
 
 # Sniper arrow
 execute as @e[name="bullet"] run data merge entity @s {NoGravity:1b}
@@ -37,6 +37,3 @@ execute as @e[name="air_strike"] at @s unless block ~ ~-2 ~ air run summon tnt ~
 #########################
 
 # shih to test:
-# - Spawnpoint
-# - black dead
-# - scoreboars (set reset and values)

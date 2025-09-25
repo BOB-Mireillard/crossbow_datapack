@@ -1,6 +1,6 @@
 
 # Init the game
-function reset_scoreboard
+function crossbow:reset_scoreboard
 function crossbow:gamerule
 function crossbow:set_scoreboard
 

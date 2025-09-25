@@ -1,6 +1,5 @@
 # Function to automaticaly set a spawnpoint
-
-execute at @a[scores={do_spawnpoint=1}] as @s run spawnpoint @s ~ ~ ~
-execute at @a[scores={do_spawnpoint=1}] as @s run tellraw @s "Automatic spawnpoint set !"
+execute as @a if entity @a[scores={do_spawnpoint=1}] at @s run spawnpoint
+execute as @a if entity @a[scores={do_spawnpoint=1}] at @s run say "Automatic spawnpoint set !"
 
 schedule function crossbow:spawnpoint 30s
