@@ -33,7 +33,8 @@ execute as @e[name="air_strike"] at @s unless block ~ ~-1 ~ air run function cro
 #################################
 
 # # sounds
-# playsound entity.firework_rocket.blast master @s ~ ~ ~
+execute at @e[type=arrow] run playsound entity.firework_rocket.launch ambient @s ~ ~ ~ 100 1 1 
+execute at @e[type=arrow] run playsound entity.firework_rocket.blast ambient @p ~ ~ ~ 100 0 1
 
 #########################
 
