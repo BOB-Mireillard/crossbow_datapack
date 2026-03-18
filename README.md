@@ -1,5 +1,5 @@
 # Crossbow Warfare Datapack V.0.2 (For 1.21.4)
-*(September 18th 2025 update)*
+*(March 18th 2026 update)*
 
 **/!\ THIS DataPack is NOT made to be compatible with other datapacks as it kills**
 **constantly entities such as tnt, arrows, and items, especially if you do /reload**
@@ -19,6 +19,7 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 - Grenades
 - Landmines
 - Air Strike
+- *Saturn*
 
 # USEFUL COMMANDS
 - `crossbow:enable_spawnpoint` : **Enable the automatic respawn (every 30sec)**
@@ -27,6 +28,7 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 - `crossbow:guns` : **Give back all the weapons (use /reload instead if you can)**
 - `crossbow:kill` : **Kill all entities except players to prevent lag**
 - `crossbow:tick` : **Main Loop**
+- `crossbow:saturn` : **Give you the ultimate weappon**
 
 ***Some other functions shouldn't be used, here's what happens if you run them:***
 - `crossbow:airstrike` : **Summon a creeper that will instantly kill you**
