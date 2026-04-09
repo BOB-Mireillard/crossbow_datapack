@@ -24,3 +24,5 @@ Adding some features:
     - Death count but to trigger the black screen
 - Testing on some soundeffect
 - Adding Saturn
+- Added Napalm grenades
+Fixed lags with water collision

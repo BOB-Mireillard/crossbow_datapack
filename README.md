@@ -1,5 +1,5 @@
 # Crossbow Warfare Datapack V.0.2 (For 1.21.4)
-*(March 18th 2026 update)*
+*(April 4th 2026 update)*
 
 **/!\ THIS DataPack is NOT made to be compatible with other datapacks as it kills**
 **constantly entities such as tnt, arrows, and items, especially if you do /reload**
@@ -16,7 +16,7 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 - Automatic rifle (use an autoclick for a better result)
 - Shotgun
 - Sniper rifle
-- Grenades
+- Grenades and Napalm Grenades
 - Landmines
 - Air Strike
 - *Saturn*

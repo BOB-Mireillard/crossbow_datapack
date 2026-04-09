@@ -1,6 +1,7 @@
 # Clear all the weapons
 clear @a crossbow
 clear @a egg
+clear @a snowball
 clear @a silverfish_spawn_egg
 clear @a minecraft:arrow
 clear @a endermite_spawn_egg

@@ -9,10 +9,21 @@ execute as @a at @s unless entity @s[nbt={active_effects:[{id:"minecraft:saturat
 function crossbow:format_hotbar
 function crossbow:kill_entities
 
-# EGG to bomb
+# EGG and snowball securities 
+execute as @e[type=minecraft:egg] at @s if block ~-1 ~-1 ~-1 water run kill @s
+execute as @e[type=minecraft:egg] at @s if block ~1 ~-1 ~1 water run kill @s
+execute as @e[type=minecraft:snowball] at @s if block ~-1 ~-1 ~-1 water run kill @s
+execute as @e[type=minecraft:snowball] at @s if block ~1 ~-1 ~1 water run kill @s
+# EGG and Snowball spawn
 execute as @e[type=minecraft:egg] at @s unless block ~-1 ~-1 ~-1 air run summon minecraft:chicken ~ ~ ~ {CustomName:'"bomb"'}
 execute as @e[type=minecraft:egg] at @s unless block ~1 ~-1 ~1 air run summon minecraft:chicken ~ ~ ~ {CustomName:'"bomb"'}
-execute at @e[name="bomb"] run summon minecraft:tnt ~ ~ ~ {explosion_power:8}
+execute as @e[type=minecraft:snowball] at @s unless block ~-1 ~-1 ~-1 air run summon minecraft:chicken ~ ~ ~ {CustomName:'"napalm"'}
+execute as @e[type=minecraft:snowball] at @s unless block ~1 ~-1 ~1 air run summon minecraft:chicken ~ ~ ~ {CustomName:'"napalm"'}
+# EGG and snowball explosion
+execute at @e[name="bomb"] run summon minecraft:tnt ~ ~ ~ {explosion_power:5}
+execute at @e[name="napalm"] run function crossbow:bomb
+
+#
 
 # ENDERMITE block pattern
 execute at @e[type=endermite] run function crossbow:generate_mine
