@@ -1,5 +1,5 @@
 # Crossbow Warfare Datapack V.0.2 (For 1.21.4)
-*(April 4th 2026 update)*
+*(April 10th 2026 update)*
 
 **/!\ THIS DataPack is NOT made to be compatible with other datapacks as it kills**
 **constantly entities such as tnt, arrows, and items, especially if you do /reload**

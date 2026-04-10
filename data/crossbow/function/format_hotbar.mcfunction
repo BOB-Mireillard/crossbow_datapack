@@ -6,6 +6,6 @@ execute as @a unless data entity @s Inventory[{Slot:1b,id:"minecraft:crossbow"}]
 execute as @a unless data entity @s Inventory[{Slot:2b,id:"minecraft:egg"}] run item replace entity @s hotbar.2 with minecraft:egg
 execute as @a unless data entity @s Inventory[{Slot:3b,id:"minecraft:endermite_spawn_egg"}] run item replace entity @s hotbar.3 with minecraft:endermite_spawn_egg
 execute as @a unless data entity @s Inventory[{Slot:4b,id:"minecraft:snowball"}] run item replace entity @s hotbar.4 with minecraft:snowball
-execute as @a unless data entity @s Inventory[{Slot:7b,id:"minecraft:crossbow"}] run item replace entity @a hotbar.7 with barrier[custom_name="\"Sniper\"",can_place_on={blocks:"structure_void"}]
-execute as @a unless data entity @s Inventory[{Slot:8b,id:"minecraft:crossbow"}] run item replace entity @a hotbar.8 with barrier[custom_name="\"Air Striker\"",can_place_on={blocks:"structure_void"}]
+execute as @a unless data entity @s Inventory[{Slot:7b,id:"minecraft:crossbow"}] run item replace entity @s hotbar.7 with barrier[custom_name="\"Sniper\"",can_place_on={blocks:"structure_void"}]
+execute as @a unless data entity @s Inventory[{Slot:8b,id:"minecraft:crossbow"}] run item replace entity @s hotbar.8 with barrier[custom_name="\"Air Striker\"",can_place_on={blocks:"structure_void"}]
 execute as @a unless data entity @s Inventory[{container:9b,id:"minecraft:arrow"}] run item replace entity @a container.9 with arrow
