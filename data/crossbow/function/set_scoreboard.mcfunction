@@ -7,3 +7,4 @@ scoreboard objectives add death_count deathCount
 # Display the scoreboard
 scoreboard objectives setdisplay below_name kill
 scoreboard objectives setdisplay list death_count
+scoreboard objectives setdisplay sidebar black_screen
