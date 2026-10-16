@@ -56,7 +56,7 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 
 BOB_Mireillard: 
   - @bob_mireillard (almost everywhere)
-  - bob_mireillard@gmail.com
+  - bob.mireillard@gmail.com
 
 Marphys Studio:
   - @marphysstudio (instagram)
