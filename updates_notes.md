@@ -25,5 +25,5 @@ Adding some features:
 - Testing on some soundeffect
 - Adding Saturn
 - Added Napalm grenades
-Fixed lags with water collision
-Fixed crossbow cross-deletion and cross-reload
+- Fixed lags with water collision
+- Fixed crossbow MP-deletion and MP-reload
