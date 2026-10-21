@@ -1,3 +1,3 @@
-summon minecraft:tnt ~ ~ ~ {explosion_power:5}
+$summon minecraft:tnt ~ ~ ~ {explosion_power:$(egg_power)}
 summon armadillo ~ ~ ~ {Invulnerable:1b,CustomName:'"n2"'}
-schedule function crossbow:napalm 2t
+schedule function crossbow:napalm_relais 2t

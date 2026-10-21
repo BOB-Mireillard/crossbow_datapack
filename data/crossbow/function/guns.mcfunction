@@ -10,11 +10,11 @@ clear @a endermite_spawn_egg
 # Give all the weapons #
 ########################
 
-function crossbow:format_hotbar
+function crossbow:format_hotbar with storage crossbow:settings
 # Sniper
-function crossbow:sniper
+function crossbow:sniper with storage crossbow:settings
 # Airstrike
-function crossbow:airstrike_reload
+function crossbow:airstrike_reload with storage crossbow:settings
 # arrow
 item replace entity @a container.9 with arrow
 

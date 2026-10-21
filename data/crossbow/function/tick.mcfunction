@@ -1,12 +1,12 @@
 ## Here's the main loop of the datapack, run every tick ##
 
 # Handle the scoreboards
-execute as @a if entity @s[scores={black_screen=1}] run function crossbow:black_screen
+execute as @a if entity @s[scores={black_screen=1}] run schedule function crossbow:black_screen 0.5
 
 # Give players effect
 execute as @a at @s unless entity @s[nbt={active_effects:[{id:"minecraft:saturation"}]}] run effect give @s saturation infinite
 # Format hotbar
-function crossbow:format_hotbar
+function crossbow:format_hotbar with storage crossbow:settings
 function crossbow:kill_entities
 
 # EGG and snowball securities 
@@ -20,8 +20,8 @@ execute as @e[type=minecraft:egg] at @s unless block ~1 ~-1 ~1 air run summon mi
 execute as @e[type=minecraft:snowball] at @s unless block ~-1 ~-1 ~-1 air run summon minecraft:chicken ~ ~ ~ {CustomName:'"napalm"'}
 execute as @e[type=minecraft:snowball] at @s unless block ~1 ~-1 ~1 air run summon minecraft:chicken ~ ~ ~ {CustomName:'"napalm"'}
 # EGG and snowball explosion
-execute at @e[name="bomb"] run summon minecraft:tnt ~ ~ ~ {explosion_power:5}
-execute at @e[name="napalm"] run function crossbow:bomb
+$execute at @e[name="bomb"] run summon minecraft:tnt ~ ~ ~ {explosion_power:$(egg_power)}
+execute at @e[name="napalm"] run function crossbow:bomb with storage crossbow:settings
 
 #
 

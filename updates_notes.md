@@ -9,7 +9,7 @@ First stable version, includes the following weapons:
 - Landmine
 
 **V.0.2**
-*(uncomming date)*
+*(April 20th 2026)*
 Optimizing currents features
 Adding new weapons:
 - Sniper rifle
