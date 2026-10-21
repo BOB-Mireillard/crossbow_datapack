@@ -35,3 +35,4 @@ Adding some features:
    - is fire (ak and shotgun)
    - egg power
 - refacto napalm function, adding a relais to bypass shedule unable to load settings
+.
