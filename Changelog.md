@@ -35,4 +35,10 @@ Adding some features:
    - is fire (ak and shotgun)
    - egg power
 - refacto napalm function, adding a relais to bypass shedule unable to load settings
-.
+
+# October 22nd 2026
+- Fixed Egg and Snowballs by increasing detecting zone (testing)
+- Test to implement custom variable
+    - failed to reload sniper and airstrike, new solution involved, might not keep this one)
+- changed positions of landmines and napalm as well as changing their name for those
+- preaparing custom variable by adding a function to a better handling of eggs
