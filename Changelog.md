@@ -1,4 +1,4 @@
-# UPDATES (Latest: V.0.1)
+# UPDATES (Latest: V.0.3)
 
 **V.0.1**
 # September 18th 2025
@@ -28,6 +28,7 @@ Adding some features:
 - Fixed lags with water collision
 - Fixed crossbow MP-deletion and MP-reload
 
+**V.0.3**
 # October 21th 2026
 - put a schedule for the blackscreen to test if it solve the bug
 - setting default values for variables such as explosion power
