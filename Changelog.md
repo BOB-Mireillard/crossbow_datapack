@@ -57,3 +57,4 @@ Adding some features:
 - Fixed napalm triggering multiple times
 - say_values now display the settings in yellow and doesn't break if a value is missing
 - airstrike_power setting now changes the Air Strike explosion power
+.
