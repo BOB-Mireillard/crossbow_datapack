@@ -1,7 +1,7 @@
 ## Here's the main loop of the datapack, run every tick ##
 
 # Handle the scoreboards
-execute as @a if entity @s[scores={black_screen=1}] run schedule function crossbow:black_screen 1s
+execute as @e[type=player,scores={black_screen=1..}] run function crossbow:black_screen
 
 # Give players effect
 execute as @a at @s unless entity @s[nbt={active_effects:[{id:"minecraft:saturation"}]}] run effect give @s saturation infinite
@@ -51,7 +51,7 @@ kill @e[type=minecraft:snowball,tag=impact]
 # EGG and snowball explosion
 
 execute as @e[name="bomb"] at @s run function crossbow:summon_tnt with storage crossbow:settings
-execute at @e[name="napalm"] run function crossbow:bomb with storage crossbow:settings
+execute as @e[name="napalm"] at @s run function crossbow:bomb with storage crossbow:settings
 
 #
 
@@ -61,13 +61,16 @@ execute at @e[type=endermite] run function crossbow:generate_mine
 # SILVERFISH to TNT
 execute at @e[name="explosif"] run summon minecraft:tnt ~ ~4 ~
 
+# Sniper and Air Striker reload
+function crossbow:reload_weapons
+
 # Sniper arrow
 execute as @e[name="bullet"] run data merge entity @s {NoGravity:1b}
 
 # Handle the Air Striker
 execute at @e[name="bullet_strike"] run function crossbow:airstrike
-execute as @e[name="air_strike"] at @s unless block ~ ~-2 ~ air run function crossbow:summon_airstrike
-execute as @e[name="air_strike"] at @s unless block ~ ~-1 ~ air run function crossbow:summon_airstrike
+execute as @e[name="air_strike"] at @s unless block ~ ~-2 ~ air run function crossbow:summon_airstrike with storage crossbow:settings
+execute as @e[name="air_strike"] at @s unless block ~ ~-1 ~ air run function crossbow:summon_airstrike with storage crossbow:settings
 
 #################################
 ########### TEST ZONE ###########

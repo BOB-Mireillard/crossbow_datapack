@@ -9,3 +9,5 @@ scoreboard players reset @a death_count
 scoreboard objectives setdisplay below_name
 scoreboard objectives setdisplay list
 scoreboard objectives setdisplay sidebar
+scoreboard players reset @a sniper_cd
+scoreboard players reset @a airstrike_cd

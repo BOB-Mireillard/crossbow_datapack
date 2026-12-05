@@ -12,9 +12,11 @@ clear @a endermite_spawn_egg
 
 function crossbow:format_hotbar with storage crossbow:settings
 # Sniper
-function crossbow:sniper with storage crossbow:settings
+scoreboard players reset @a sniper_cd
+execute as @a run function crossbow:sniper with storage crossbow:settings
 # Airstrike
-function crossbow:airstrike_reload with storage crossbow:settings
+scoreboard players reset @a airstrike_cd
+execute as @a run function crossbow:airstrike_reload with storage crossbow:settings
 # arrow
 item replace entity @a container.9 with arrow
 

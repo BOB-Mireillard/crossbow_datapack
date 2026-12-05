@@ -8,3 +8,8 @@ scoreboard objectives add death_count deathCount
 scoreboard objectives setdisplay below_name kill
 scoreboard objectives setdisplay list death_count
 scoreboard objectives setdisplay sidebar black_screen
+
+# Internal scoreboards (weapons cooldown and temp values)
+scoreboard objectives add crossbow_tmp dummy
+scoreboard objectives add sniper_cd dummy
+scoreboard objectives add airstrike_cd dummy
