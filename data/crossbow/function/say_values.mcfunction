@@ -1,0 +1,1 @@
+$tellraw @ {"text": "egg: $(egg_power) crsb dmg: $(crossbow_damage)  airstrike_power $(airstrike_power)  reload: s: $(sniper_reload_time) a: $(airstrike_reload_time) | flame $(is_flame)","color":"yellow"}
