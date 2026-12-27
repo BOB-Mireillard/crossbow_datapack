@@ -1,4 +1,4 @@
-# UPDATES (Latest: V.0.1)
+# UPDATES (Latest: V.0.4)
 
 **V.0.1**
 *(September 18th 2025)*
@@ -37,3 +37,11 @@ Adding some features:
 - Fixed black screen when you die
 - Fixed automatic spawnpoint
 - Fixed napalm grenades
+
+**V.0.4**
+*(December 27th 2026)*
+Adding some features:
+- Automatic rifle shoots while holding right click (no more autoclick)
+- Automatic rifle kills count for the shooter
+- Grenades and Napalm grenades explode when they hit a player
+- Fixed "All clear !" repeated after an Air Strike

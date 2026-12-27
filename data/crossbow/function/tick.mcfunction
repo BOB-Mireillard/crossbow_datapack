@@ -63,6 +63,7 @@ execute at @e[name="explosif"] run summon minecraft:tnt ~ ~4 ~
 
 # Sniper and Air Striker reload
 function crossbow:reload_weapons
+scoreboard players remove @a[scores={ak_cd=1..}] ak_cd 1
 
 # Sniper arrow
 execute as @e[name="bullet"] run data merge entity @s {NoGravity:1b}

@@ -1,5 +1,4 @@
-# Give the AK47, power enchantment must be between 1 and 255 or the item is invalid
+# Give the AK47: a stick that looks like a crossbow, holding right click shoots (see ak_shoot advancement)
+# consumable with a huge consume time = "using item" as long as right click is held, never consumed
 
-execute store result score #dmg crossbow_tmp run data get storage crossbow:settings crossbow_damage
-execute if score #dmg crossbow_tmp matches 1..255 run function crossbow:give_ak_power with storage crossbow:settings
-execute unless score #dmg crossbow_tmp matches 1..255 run function crossbow:give_ak_nopower
+item replace entity @a hotbar.0 with stick[custom_name='"AK47"',custom_data={ak47:1b},item_model="minecraft:crossbow",max_stack_size=1,consumable={consume_seconds:1000000,animation:"none",has_consume_particles:false}]

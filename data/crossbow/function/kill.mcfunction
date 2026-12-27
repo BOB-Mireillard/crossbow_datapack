@@ -1,4 +1,3 @@
-
 # Kill laggy entity
 
 # Multiple Kill (prevent from duplicating tnt, ex: in water)

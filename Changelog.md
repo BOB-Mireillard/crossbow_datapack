@@ -1,4 +1,4 @@
-# UPDATES (Latest: V.0.3)
+# UPDATES (Latest: V.0.4)
 
 **V.0.1**
 # September 18th 2025
@@ -59,3 +59,10 @@ Adding some features:
 - say_values now display the settings in yellow and doesn't break if a value is missing
 - airstrike_power setting now changes the Air Strike explosion power
 .
+
+**V.0.4**
+# December 27th 2026
+- Grenades and napalm now explode when they hit a player
+- Automatic rifle (AK47) now shoots 5 arrows/s while holding right click, no autoclick needed
+    - kills with the AK47 now count for the shooter
+- Fixed "All clear !" repeated after an airstrike (one cleanup and one message, once every creeper has landed)

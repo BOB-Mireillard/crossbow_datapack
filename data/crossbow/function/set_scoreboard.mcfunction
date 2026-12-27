@@ -10,5 +10,6 @@ scoreboard objectives setdisplay list death_count
 
 # Internal scoreboards (weapons cooldown and temp values)
 scoreboard objectives add crossbow_tmp dummy
+scoreboard objectives add ak_cd dummy
 scoreboard objectives add sniper_cd dummy
 scoreboard objectives add airstrike_cd dummy

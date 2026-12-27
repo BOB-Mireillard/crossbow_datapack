@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": { "type": "minecraft:egg" }
+          }
+        }
+      }
+    }
+  },
+  "rewards": { "function": "crossbow:egg_hit" }
+}

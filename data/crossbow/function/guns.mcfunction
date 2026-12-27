@@ -1,5 +1,6 @@
 # Clear all the weapons
 clear @a crossbow
+clear @a stick[custom_data~{ak47:1b}]
 clear @a egg
 clear @a snowball
 clear @a silverfish_spawn_egg

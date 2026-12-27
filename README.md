@@ -1,5 +1,5 @@
-# Crossbow Warfare Datapack V.0.3 (For 1.21.4)
-*(December 5th 2026 update)*
+# Crossbow Warfare Datapack V.0.4 (For 1.21.4)
+*(December 27th 2026 update)*
 
 **/!\ THIS DataPack is NOT made to be compatible with other datapacks as it kills**
 **constantly entities such as tnt, arrows, and items, especially if you do /reload**
@@ -13,7 +13,7 @@ I was tired of making the command blocks again and again so I made a Datapack.
 **Minecraft Version: __1.21.4__**
 
 This datapack uses custom crossbows and custom items to recreate weapons such as:
-- Automatic rifle (use an autoclick for a better result)
+- Automatic rifle (hold right click to shoot, 5 shots/s)
 - Shotgun
 - Sniper rifle
 - Grenades and Napalm Grenades

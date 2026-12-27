@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "use": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:stick",
+          "predicates": { "minecraft:custom_data": "{ak47:1b}" }
+        }
+      }
+    }
+  },
+  "rewards": { "function": "crossbow:ak_using" }
+}

@@ -2,4 +2,5 @@
 
 $summon tnt ~ ~-2 ~ {explosion_power:$(airstrike_power)}
 kill @s[name="air_strike"]
-schedule function crossbow:kill 5s
+scoreboard players set #strike_wait crossbow_tmp 0
+schedule function crossbow:airstrike_end 5s
