@@ -43,5 +43,10 @@ Adding some features:
 Adding some features:
 - Automatic rifle shoots while holding right click (no more autoclick)
 - Automatic rifle kills count for the shooter
-- Grenades and Napalm grenades explode when they hit a player
+- Grenades and Napalm grenades explode when they hit a player (even the thrower)
 - Fixed "All clear !" repeated after an Air Strike
+- Fixed Grenades and Napalm grenades disappearing without exploding
+- Fixed Grenades exploding too close when sneaking
+- Fixed weapons given back to everyone and weapons duplication
+- Automatic rifle sound is now in front of the player
+- Settings are kept in their limits

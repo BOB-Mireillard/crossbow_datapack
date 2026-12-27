@@ -31,4 +31,5 @@ execute store success score #clear crossbow_tmp if block ^ ^ ^0.5 air if block ^
 tag @s remove ak_shooter
 execute if score #clear crossbow_tmp matches 1 positioned ^ ^ ^2 run function crossbow:ak_summon with storage crossbow:ak
 execute unless score #clear crossbow_tmp matches 1 run function crossbow:ak_summon with storage crossbow:ak
-playsound minecraft:item.crossbow.shoot player @a ~ ~ ~
+# 2 blocks ahead: played right on the head, the sound seems to come from a random side
+playsound minecraft:item.crossbow.shoot player @a ^ ^ ^2

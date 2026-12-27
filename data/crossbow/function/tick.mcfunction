@@ -25,20 +25,9 @@ execute as @e[type=minecraft:snowball,tag=!impact] at @s if block ~-1 ~ ~ water 
 execute as @e[type=minecraft:snowball,tag=!impact] at @s if block ~ ~ ~1 water run kill @s
 execute as @e[type=minecraft:snowball,tag=!impact] at @s if block ~ ~ ~-1 water run kill @s
 
-# EGG and Snowball spawn
-execute as @e[type=minecraft:egg,tag=!impact] at @s unless block ~ ~-1 ~ air run tag @s add impact
-execute as @e[type=minecraft:egg,tag=!impact] at @s unless block ~ ~1 ~ air run tag @s add impact
-execute as @e[type=minecraft:egg,tag=!impact] at @s unless block ~1 ~ ~ air run tag @s add impact
-execute as @e[type=minecraft:egg,tag=!impact] at @s unless block ~-1 ~ ~ air run tag @s add impact
-execute as @e[type=minecraft:egg,tag=!impact] at @s unless block ~ ~ ~1 air run tag @s add impact
-execute as @e[type=minecraft:egg,tag=!impact] at @s unless block ~ ~ ~-1 air run tag @s add impact
-
-execute as @e[type=minecraft:snowball,tag=!impact] at @s unless block ~ ~-1 ~ air run tag @s add impact
-execute as @e[type=minecraft:snowball,tag=!impact] at @s unless block ~ ~1 ~ air run tag @s add impact
-execute as @e[type=minecraft:snowball,tag=!impact] at @s unless block ~1 ~ ~ air run tag @s add impact
-execute as @e[type=minecraft:snowball,tag=!impact] at @s unless block ~-1 ~ ~ air run tag @s add impact
-execute as @e[type=minecraft:snowball,tag=!impact] at @s unless block ~ ~ ~1 air run tag @s add impact
-execute as @e[type=minecraft:snowball,tag=!impact] at @s unless block ~ ~ ~-1 air run tag @s add impact
+# EGG and Snowball about to hit a block or a player
+execute as @e[type=minecraft:egg,tag=!impact] at @s run function crossbow:projectile
+execute as @e[type=minecraft:snowball,tag=!impact] at @s run function crossbow:projectile
 
 # ENTITY SPAWN
 execute at @e[type=minecraft:egg,tag=impact] run summon minecraft:chicken ~ ~ ~ {CustomName:'"bomb"'}

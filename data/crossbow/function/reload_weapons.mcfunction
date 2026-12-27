@@ -2,8 +2,8 @@
 # The cooldown only starts once the weapon has been shot (slot not holding a loaded crossbow anymore)
 
 # Cooldown ended -> give a loaded weapon
-execute as @a[scores={sniper_cd=1}] run function crossbow:sniper_relais
-execute as @a[scores={airstrike_cd=1}] run function crossbow:airstrike_relais
+execute as @a[scores={sniper_cd=1}] run function crossbow:sniper with storage crossbow:settings
+execute as @a[scores={airstrike_cd=1}] run function crossbow:airstrike_reload with storage crossbow:settings
 
 # Count down (in ticks)
 scoreboard players remove @a[scores={sniper_cd=1..}] sniper_cd 1

@@ -24,9 +24,9 @@ This datapack uses custom crossbows and custom items to recreate weapons such as
 # USEFUL COMMANDS
 - `crossbow:enable_spawnpoint` : **Enable the automatic respawn (every 30sec)**
 - `crossbow:disable_spawnpoint` : **Disable the  automatic respawn**
-- `crossbow:load` : **Clear the custom items, give them back and kill all the entities**
-- `crossbow:guns` : **Give back all the weapons (use /reload instead if you can)**
-- `crossbow:kill` : **Kill all entities except players to prevent lag**
+- `crossbow:load` : **Clear the custom items, give them back, kill all arrows and dropped items, and reset the scores**
+- `crossbow:guns` : **Give back all the weapons and apply the settings**
+- `crossbow:kill` : **Kill all arrows and dropped items to prevent lag**
 - `crossbow:tick` : **Main Loop**
 - `crossbow:saturn` : **Give you the ultimate weappon**
 - `crossbow:debug` : **Display the current settings in the chat**
@@ -45,14 +45,17 @@ Some values can be changed with this command (they are kept after a /reload):
 
 | Setting | Default | Description |
 |---|---|---|
-| `egg_power` | 5 | Explosion power of the grenades, also the size of the napalm fire |
+| `egg_power` | 5 | Explosion power of the grenades, also the size of the napalm fire (0 to 19) |
 | `crossbow_damage` | 3 | Power of the automatic rifle (1 to 255, any other value removes it) |
 | `is_flame` | 1 | `1` = flaming arrows for the rifle and the shotgun, `0` = no fire |
 | `sniper_reload_time` | 10 | Sniper reload time in seconds (at least 1) |
 | `airstrike_reload_time` | 30 | Air Strike reload time in seconds (at least 1) |
 | `airstrike_power` | 10 | Explosion power of the Air Strike |
 
-Then run `/reload`(recommended) or `crossbow:guns` to get the weapons with the new settings.
+Then run `/function crossbow:guns` to get the weapons with the new settings.
+Values out of the limits are brought back to the closest allowed one.
+
+`/reload` also works, but it resets the kills, the deaths and the automatic spawnpoint.
 
 # CREDITS
 *This Datapacks was made by BOB_Mireillard for* ***Marphys Studio.***

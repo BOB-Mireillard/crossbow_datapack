@@ -66,3 +66,14 @@ Adding some features:
 - Automatic rifle (AK47) now shoots 5 arrows/s while holding right click, no autoclick needed
     - kills with the AK47 now count for the shooter
 - Fixed "All clear !" repeated after an airstrike (one cleanup and one message, once every creeper has landed)
+- Fixed grenades and napalm not exploding on players (the first version never triggered)
+    - also explode on the thrower, but only once the projectile has left him
+- Fixed grenades and napalm disappearing without exploding on some blocks (now checks the whole next move instead of 1 block around)
+    - no more early explosion when throwing while sneaking
+    - goes through grass, flowers, torches... (list in tags/block/passable.json) and works in caves
+- Fixed AK47 and shotgun given back to every players when only one loses his
+- Fixed AK47 and shotgun duplication, the old one is cleared when moved out of its slot
+- Fixed arrow given back every tick
+- AK47 sound is now played in front of the player
+- crossbow:guns now keeps the settings in their limits (egg_power 0 to 19, reload times at least 1)
+- deleted sniper_relais, airstrike_relais and other useless lines
